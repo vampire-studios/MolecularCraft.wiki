@@ -2,7 +2,7 @@ Item formula are assigned using datapacks.
 They can be assigned per item or per tag.
 
 The file content must look like this:
-```JSON
+```JSON5
 {
   // Formula compound
   "molecules": [
