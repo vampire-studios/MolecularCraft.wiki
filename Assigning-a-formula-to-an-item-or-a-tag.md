@@ -2,7 +2,7 @@ Item formula are assigned using datapacks.
 They can be assigned per item or per tag.
 
 The file content must look like this:
-`
+```JSON
 {
   // Formula compound
   "molecules": [
@@ -17,7 +17,7 @@ The file content must look like this:
   ],
   "replace": false // Should this file overwrite or not others with the same name.
 }
-`
+```
 
 The folder where you place this file depends on what you want it to be applied to:
 
