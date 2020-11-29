@@ -4,7 +4,7 @@ They can be assigned per item or per tag.
 The file content must look like this:
 ```JSON5
 {
-  // Formula compound
+  // Formula compounds
   "molecules": [
     {
       "amount": 144, // the amount of the compound in the formula
